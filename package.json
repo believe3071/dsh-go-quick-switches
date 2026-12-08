@@ -1,7 +1,6 @@
 {
   "name": "dsh-go-plugin-toggle",
   "version": "0.2.0",
-  "private": true,
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -49,5 +48,26 @@
         }
       ]
     }
-  }
+  },
+  "description": "DSH Go 原生插件：一个面板集中开关所有插件，与设置页双向同步",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-go",
+    "dsh",
+    "plugin-manager",
+    "switches"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/believe3071/dsh-go-plugin-toggle.git"
+  },
+  "homepage": "https://github.com/believe3071/dsh-go-plugin-toggle",
+  "author": "believe3071",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ]
 }
