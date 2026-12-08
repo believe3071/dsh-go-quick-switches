@@ -19,20 +19,6 @@
     },
     "icon": "plugin",
     "contributes": {
-      "composer.actions": [
-        {
-          "id": "open-plugins-panel",
-          "label": {
-            "zh": "插件开关",
-            "en": "Plugins"
-          },
-          "icon": "plugin",
-          "effect": {
-            "type": "open",
-            "page": "panel:plugins-panel"
-          }
-        }
-      ],
       "panels": [
         {
           "id": "plugins-panel",
