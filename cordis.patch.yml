@@ -1,4 +1,4 @@
 # id: any unique id; name: must equal "name" in package.json.
 - insert:
-    - id: dsh-go-plugin-toggle
-      name: dsh-go-plugin-toggle
+    - id: dsh-go-quick-switches
+      name: dsh-go-quick-switches

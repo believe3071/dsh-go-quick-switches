@@ -1,5 +1,5 @@
 {
-  "name": "dsh-go-plugin-toggle",
+  "name": "dsh-go-quick-switches",
   "version": "0.2.0",
   "type": "module",
   "main": "lib/index.js",
@@ -14,8 +14,8 @@
   "dshGo": {
     "v": 1,
     "title": {
-      "zh": "插件开关",
-      "en": "Plugin switches"
+      "zh": "一键插件开关",
+      "en": "One-tap plugin switches"
     },
     "icon": "plugin",
     "contributes": {
