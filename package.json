@@ -60,9 +60,9 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/believe3071/dsh-go-plugin-toggle.git"
+    "url": "git+https://github.com/believe3071/dsh-go-quick-switches.git"
   },
-  "homepage": "https://github.com/believe3071/dsh-go-plugin-toggle",
+  "homepage": "https://github.com/believe3071/dsh-go-quick-switches",
   "author": "believe3071",
   "files": [
     "lib",

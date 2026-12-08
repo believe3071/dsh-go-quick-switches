@@ -27,7 +27,7 @@ App 自带的路径：
 ## 安装
 
 ```bash
-dsh plugin --profile web add github:believe3071/dsh-go-plugin-toggle
+dsh plugin --profile web add github:believe3071/dsh-go-quick-switches
 ```
 
 或本地包：
