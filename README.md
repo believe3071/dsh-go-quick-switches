@@ -41,10 +41,11 @@ dsh plugin --profile web add ~/.dsh/dsh-go/plugins/dsh-go-quick-switches
 
 ## 显示名覆盖
 
-仓库里带了两个中文名，装到别的机器上也生效：
+仓库里带了三个中文名，装到别的机器上也生效：
 
 | 包 | 显示名 |
 |---|---|
+| dsh-live-compact | 就地压缩 |
 | @ccch1mneyyy/dsh-media | 图片视频生成 |
 | @jwbo6/dsh-rea | REA 逆向插件 |
 
