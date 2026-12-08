@@ -1,0 +1,53 @@
+{
+  "name": "dsh-go-plugin-toggle",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "插件开关",
+      "en": "Plugin switches"
+    },
+    "icon": "plugin",
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "open-plugins-panel",
+          "label": {
+            "zh": "插件开关",
+            "en": "Plugins"
+          },
+          "icon": "plugin",
+          "effect": {
+            "type": "open",
+            "page": "panel:plugins-panel"
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": "plugins-panel",
+          "title": {
+            "zh": "插件开关",
+            "en": "Plugin switches"
+          },
+          "icon": "plugin",
+          "placement": [
+            "chat.panel",
+            "session.tab"
+          ]
+        }
+      ]
+    }
+  }
+}
