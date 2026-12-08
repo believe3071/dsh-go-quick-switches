@@ -1,5 +1,6 @@
 # 一键插件开关（dsh-go-quick-switches）
 
+给 dsh-go 手机 App 加一个「一步直达」的插件开关面板。
 
 ## 它省掉了什么
 
